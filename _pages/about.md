@@ -10,10 +10,9 @@ redirect_from:
 
 Hi, I’m Adrita Das.
 
-My research interests lie at the intersection of machine learning, generative AI, and computational biology. I am interested in developing efficient and reliable machine learning methods to understand complex biological and scientific problems.
- 
+My research interests are in machine learning, generative AI, and their applications to scientific problems, particularly in biology and chemistry. I enjoy exploring how machine learning can help us understand complex systems and develop new approaches to scientific research.
 
-Feel free to explore my projects and technical blogs. If you share similar interests or have exciting ideas to discuss, don't hesitate to reach out via email. Let's collaborate and create something amazing together!
+Feel free to explore my projects and technical blogs. 
 
 Click here to learn more about my:
   * [Courses](https://adrita78.github.io/education/)
