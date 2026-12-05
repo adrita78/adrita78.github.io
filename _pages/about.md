@@ -20,9 +20,8 @@ Click here to learn more about my:
   * [Projects](https://adrita78.github.io/projects/)
   * [Teaching and Mentorship](https://adrita78.github.io/teaching/)
 
-Skills!
+Skills
 ------
-Skills Summary
 - Programming Languages: Python, C++, JavaScript, R, Java, MATLAB, Octave, LaTeX
 - Frameworks & Libraries: PyTorch, NumPy, Pandas, SciPy
 - Tools & Version Control: Git
