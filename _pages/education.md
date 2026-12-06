@@ -6,9 +6,9 @@ author_profile: true
 ---
 
 ### Carnegie Mellon University
-August 2022 - May 2024
+August 2022 - December 2023
 
-Master of Science, Computational Biology- Machine Learning (AI-ML Research)
+Master of Science Biomedical Engineering
 
 
 ### Carnegie Mellon University
@@ -16,6 +16,6 @@ July 2017 - July 2021
 
 Bachelor of Technology, Major in Bioengineering
 
-GPA: 7.84/10.00
+GPA: 7.85/10.00
 
 [Return to Main Page](https://adrita78.github.io)
