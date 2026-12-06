@@ -6,12 +6,12 @@ author_profile: true
 ---
 ### Neuromatch Acamdey
 ------
-Deep Learning Teaching Assistant
+Deep Learning Pre-Pod Teaching Assistant
 
-May 2023 2022 - Present
+May 2023
 
-  * Taught students machine learning topics such as GANs, Deep-Q Learning, Duality, Rademacher Complexity, Reinforcement Learning, Kernel PCA, Random Forests, Graphical Models and more
-  * Led recitation sessions, held office hours, proctored exams, and helped grade assignments and exams.
+  * Reviewed the learning and teaching materials for Neuromatch Academy's Deep Learning course, checking for consistency, clarity, and accuracy.
+  * Helped improve course materials to ensure consistency across topics and instructional content.
 
 
 ### Project TA Mentor at Carnegie Mellon University - Fall 2023
