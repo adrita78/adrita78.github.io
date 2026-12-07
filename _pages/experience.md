@@ -5,6 +5,14 @@ permalink: /experience/
 author_profile: true
 ---
 
+### **2026**
+
+**Adrita Das, Hyunsang Hwang,  Peiran Jiang, Barnabas Poczos, Jose Lugo-Martinez**  
+*Revisiting Deterministic Diffusion through Reverse Transition Kernels*  
+**ICLR 2027 Conference Submission**
+
+📄 [OpenReview Submission](https://openreview.net/forum?id=P824DKc3jx)
+
 ## 📚 Workshops
  
 ### **2026**
