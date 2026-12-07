@@ -8,9 +8,11 @@ redirect_from:
   - /about.html
 ---
 
-Hi, I’m Adrita Das.
+Hello, I 'm Adrita!
 
-My research interests are in machine learning, generative AI, and their applications to scientific problems, particularly in biology and chemistry. I enjoy exploring how machine learning can help us understand complex systems and develop new approaches to scientific research.
+My research interests lie in machine learning, generative AI, and their applications to scientific discovery, particularly in biology and chemistry. My recent research has focused on understanding and improving generative models for molecular systems, with an emphasis on reliable sampling, iterative refinement, and controllable generation.
+
+In my recent collaboration, I have been investigating the theoretical foundations of deterministic diffusion models, particularly their reconstruction dynamics and convergence properties through reverse transition kernels. More broadly, I am interested in developing reliable and computationally efficient machine learning methods that can capture complex scientific systems and support molecular and biomolecular discovery.
 
 Feel free to explore my projects and technical blogs. 
 
