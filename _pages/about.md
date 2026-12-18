@@ -14,13 +14,10 @@ My research interests lie in machine learning, generative AI, and their applicat
 
 Following my time at Carnegie Mellon, where I was unable to secure further research opportunities, I continued my research at Korea University. There, I have been investigating the theoretical foundations of deterministic diffusion models, particularly their reconstruction dynamics and convergence properties through reverse transition kernels. This experience has further strengthened my interest in developing reliable and computationally efficient machine learning methods for understanding complex scientific systems and advancing molecular and biomolecular discovery.
 
+
+
 Feel free to explore my projects and technical blogs. 
 
-Click here to learn more about my:
-  * [Courses](https://adrita78.github.io/education/)
-  * [Publications](https://adrita78.github.io/experience/)
-  * [Projects](https://adrita78.github.io/projects/)
-  * [Teaching and Mentorship](https://adrita78.github.io/teaching/)
 
 Skills
 ------
